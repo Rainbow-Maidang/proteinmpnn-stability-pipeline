@@ -86,4 +86,4 @@ python scripts/03_automated_qc.py \
 
 ## Author
 
-**Weng Zhitao (`Rainbow-Maidang`)** — Computational Vaccine & Protein Design Portfolio.
+**Zuut (`Rainbow-Maidang`)** — Computational Vaccine & Protein Design Portfolio.
